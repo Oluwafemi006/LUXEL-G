@@ -84,3 +84,7 @@ frontend/.env
 backend/db.sqlite3
 # Firebase
 *firebase-service-account.json
+
+# Données locales exportées
+backend/datadump.json
+backend/media/
